@@ -1,0 +1,10 @@
+node_modules/
+dist/
+
+# Google API credentials & tokens (絶対にコミットしない)
+credentials.json
+token.json
+.env
+
+*.log
+.DS_Store
